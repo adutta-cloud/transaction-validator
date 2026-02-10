@@ -1,0 +1,5 @@
+com/griddynamics/consumer/TransactionValidadtor.class
+com/griddynamics/consumer/Main.class
+com/griddynamics/consumer/ValidationVerticle.class
+com/griddynamics/consumer/TransactionInitiationVerticle.class
+com/griddynamics/consumer/models/Transaction.class
